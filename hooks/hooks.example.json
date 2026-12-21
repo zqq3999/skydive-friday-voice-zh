@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"/path/to/skydive-friday-voice/bin/friday-voice\" hook --probe",
+            "timeout": 30,
+            "async": true,
+            "statusMessage": "FRIDAY voice"
+          }
+        ]
+      }
+    ]
+  }
+}
