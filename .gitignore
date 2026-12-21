@@ -1,0 +1,17 @@
+.state/
+__pycache__/
+*.pyc
+.venv/
+friday-voice.toml
+friday/build/
+friday/probe/build/
+recordings/
+.venv-tts/
+models/
+.DS_Store
+
+build/
+.env
+.env.*
+*.key
+*.pem

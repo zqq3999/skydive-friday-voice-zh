@@ -1,0 +1,40 @@
+# Copy to friday-voice.toml (git-ignored) and edit.
+# No secrets go in this file: the ElevenLabs key comes from the
+# ELEVENLABS_API_KEY environment variable or the macOS Keychain.
+
+[voice]
+backend = "auto"        # auto | elevenlabs | mimo | neural | say | none (dry run)
+                        # auto: ElevenLabs only when allowed, else the neural voice, else say
+
+[elevenlabs]
+voice_id = ""           # a voice you designed or picked in ElevenLabs (not a clone of a real person)
+model_id = "eleven_multilingual_v2"
+stability = 0.55        # higher = steadier, more composed delivery
+similarity_boost = 0.80
+style = 0.25            # a touch of dry expressiveness; higher gets theatrical
+speed = 1.0
+use_speaker_boost = true
+output_format = "mp3_44100_128"
+timeout_seconds = 20.0
+
+[mimo]
+voice = "苏打"
+model_id = "mimo-v2.5-tts"
+timeout_seconds = 60.0
+
+[neural]                # local neural voice (Kokoro), runs on this Mac, free
+voice = "bm_george"     # British male: bm_george, bm_lewis, bm_daniel, bm_fable
+speed = 1.0
+lang = "en-gb"
+
+[say]                   # last-resort fallback, built into macOS
+voice = "Daniel"        # en_GB
+rate = 180
+
+[hook]
+enabled = true
+allow_cloud = false     # true permits real assistant replies to the selected cloud provider
+max_chars = 600
+
+[speech]
+address = "sir"         # used in stand-ins like "I've left the code on screen, sir."
